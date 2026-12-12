@@ -1,9 +1,9 @@
 # 💼 Abdul Hadi Khan Portfolio Website (V1)
 
-[<img src="images/Screenshot.avif" alt="Portfolio website home page: software engineer headline beside a laptop illustration" width="100%">](https://abdulhadikhan.netlify.app/)
+[<img src=".github/readme-header.webp" alt="Portfolio website home page: software engineer headline beside a laptop illustration" width="100%">](https://abdulhadikhan.netlify.app/)
 
-[![Live Site](https://img.shields.io/badge/live-site-2ea44f?style=for-the-badge)](https://abdulhadikhan.netlify.app/)
-![Language: JavaScript](https://img.shields.io/badge/language-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge)
+[<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/live-site.svg?variant=secondary&amp;split=true&amp;mode=dark&amp;logo=ri:LuGlobe"><img src="https://shieldcn.dev/badge/live-site.svg?variant=secondary&amp;split=true&amp;mode=light&amp;logo=ri:LuGlobe" alt="Live Site"></picture>](https://abdulhadikhan.netlify.app/)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/language-JavaScript.svg?variant=secondary&amp;split=true&amp;mode=dark&amp;logo=javascript"><img src="https://shieldcn.dev/badge/language-JavaScript.svg?variant=secondary&amp;split=true&amp;mode=light&amp;logo=javascript" alt="Language: JavaScript"></picture>
 
 ---
 
